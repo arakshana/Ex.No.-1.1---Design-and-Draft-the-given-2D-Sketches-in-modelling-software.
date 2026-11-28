@@ -1,5 +1,5 @@
 # Ex.No.-1.1-Design and Draft the given 2D Sketches in modelling software.
-##DATE:
+##DATE:28.11.26
 ## NAME:RAKSHANA A
 ## AIM
 
@@ -53,7 +53,12 @@ step 10: Click design, then drawing from design and place the front view ,top vi
 ![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
 
 ## OUTPUT
-<img width="742" height="524" alt="ex-1 1" src="https://github.com/user-attachments/assets/677a57ed-02dc-4ee5-9635-a91bb7b1ca86" />
+
+<img width="1600" height="794" alt="1 1" src="https://github.com/user-attachments/assets/87ae0916-cbf0-47ad-9605-cb22a133a40a" />
+<img width="653" height="465" alt="1 1" src="https://github.com/user-attachments/assets/f9059abb-fc13-4c5c-beb1-fc3fb002e6ab" />
+
+
+
 
 
 ## RESULT
